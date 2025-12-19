@@ -1,0 +1,2 @@
+coverage>=7.6
+#( Stmts - Miss ) / Stmts * 100%
